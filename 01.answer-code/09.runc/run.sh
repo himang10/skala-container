@@ -2,7 +2,7 @@
 
 set -eux
 
-IMAGE_NAME="runc-test"
+IMAGE_NAME="skala-registry.skala-ai.com/library/runc-test"
 VERSION="1.0"
 
 if docker ps -a --format '{{.Names}}' | grep -q '^runc-test$'; then
